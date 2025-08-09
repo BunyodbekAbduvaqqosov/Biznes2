@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+p {
+    font-size: 24px;
+    color: #333;
+}
+
+.card {
+    font-weight: bold;
+}
+.button{
+    width: Hug (214px)px;
+height: Hug (51px)px;
+padding: 15px 30px 15px 30px;
+border-radius: 81px;
+background-color: #0084FF ;
+color: #FFFFFF;
+
+}
+.cardimg img{
+    width: 492.82px;
+height: 371.89px;
+margin-top: -25px;
+margin-left: -50px;
+
+
+}
+.cardimg2{
+    margin-top: -319px;
+     /* margin-left: -100px; */
+     justify-content: center;
+     display: flex;
+}
+.cardolcham{
+    width: 230px;
+height: 230px;
+gap: 0px;
+opacity: 0px;
+ border: solid;
+ border-color: #eae6e6;
+ gap: ;
+}
+.cardolcham1{
+border: solid;
+border-color:  #eae6e6;
+}
+.cardolcham2{
+    border: solid;
+    border-color:  #eae6e6;
+}
+.cardolcham3{
+    border: solid;
+    border-color:  #eae6e6;
+}
+.cardimg{
+    gap: 40px;
+}
+.p1{
+    font-family: Rubik;
+font-size: 18px;
+font-weight: 500;
+
+
+}
+.cardimg3{
+    display: flex;
+    justify-content: center;                        
+
+}
+.span
+.cardtext4{
+    /* display: flex; */
+    justify-content: center;
+    margin-top: 100px;
+}
+.cardtext5{
+    display: flex;
+    margin-top: 100px;
+}
+.container4{
+    display: flex;
+    justify-content: center;
+}
+.h4{
+    margin-top: -20px;
+display: flex;
+justify-content: center;
+margin-left: 100px;
+}
+.card1 {
+    font-weight: bold;
+font-size: 20px;
+}
+.cardimg6{
+    display: flex;
+}
